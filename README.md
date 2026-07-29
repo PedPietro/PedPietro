@@ -5,7 +5,7 @@
 </h1>
 
 ## 💫 About Me:
-Sup Guys, i am developer in the 2nd year of high school, and for rn i am focusing im science fair projects.<br><br>
+Sup Guys, i am developer in the 2nd year of high school, and for rn i am focusing im science fair projects and studying for science olympiads.<br><br>
   
 ## 👩‍💻 Skills 
 <div align="center">
