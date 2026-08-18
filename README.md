@@ -11,7 +11,7 @@ Sup Guys, i am developer in the 2nd year of high school, and for rn i am focusin
 <div align="center">
   <table>
     <tr>
-      <td align="center"><b>Languages & Frameworks</b><br><img src="https://skillicons.dev/icons?i=javascript,java,python,kotlin,cs,net" /></td>
+      <td align="center"><b>Languages & Frameworks</b><br><img src="https://skillicons.dev/icons?i=javascript,java,python,kotlin,cs,net,cpp" /></td>
       <td align="center"><b>Backend & Databases</b><br><img src="https://skillicons.dev/icons?i=nodejs,express,mysql,mongodb" /></td>
     </tr>
     <tr>
