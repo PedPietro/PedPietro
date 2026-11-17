@@ -12,7 +12,7 @@ Sup Guys, i am developer in the 2nd year of high school, and for rn i am focusin
   <table>
     <tr>
       <td align="center"><b>Languages & Frameworks</b><br><img src="https://skillicons.dev/icons?i=javascript,java,python,kotlin,cs,cpp,react,next,ts" /></td>
-      <td align="center"><b>Backend & Databases</b><br><img src="https://skillicons.dev/icons?i=nodejs,express, net,mysql,mongodb" /></td>
+      <td align="center"><b>Backend & Databases</b><br><img src="https://skillicons.dev/icons?i=nodejs,express,net,mysql,mongodb" /></td>
     </tr>
     <tr>
       <td align="center"><b>IDEs</b><br><img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,androidstudio,arduino" /></td>
